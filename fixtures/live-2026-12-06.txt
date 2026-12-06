@@ -1,0 +1,266 @@
+# dns.google (DoH, do=1) で 2026-12-06 に取得した応答。ゾーンごとに DS(43)・DNSKEY(48)・CDS(59)・CDNSKEY(60) を問い合わせた。
+# 形式: 問い合わせ名 | QTYPE | Status | AD(1/0) | AN: Answer セクション。各レコードは "type 所有者名 TTL RDATA" を " || " で連結。
+# TTL はリゾルバのキャッシュに残っている秒数（ゾーンに設定された値ではない）。
+# RRSIG(46) は DNSKEY を覆うものだけを残し、署名本体を省いた（"46 所有者名 TTL DNSKEY alg labels origTTL expiration inception keytag signer"）。
+# NS(2) は CDS/CDNSKEY を出していたゾーンと ac-5.net だけ残した。DNSKEY の RRSIG は他の型より約 10 分後に取り直している。
+google.com. | 43 | 0 | 0 | AN:
+google.com. | 48 | 0 | 0 | AN:
+google.com. | 59 | 0 | 0 | AN:
+google.com. | 60 | 0 | 0 | AN:
+microsoft.com. | 43 | 0 | 0 | AN:
+microsoft.com. | 48 | 0 | 0 | AN:
+microsoft.com. | 59 | 0 | 0 | AN:
+microsoft.com. | 60 | 0 | 0 | AN:
+apple.com. | 43 | 0 | 0 | AN:
+apple.com. | 48 | 0 | 0 | AN:
+apple.com. | 59 | 0 | 0 | AN:
+apple.com. | 60 | 0 | 0 | AN:
+amazon.com. | 43 | 0 | 0 | AN:
+amazon.com. | 48 | 0 | 0 | AN:
+amazon.com. | 59 | 0 | 0 | AN:
+amazon.com. | 60 | 0 | 0 | AN:
+cloudflare.com. | 43 | 0 | 1 | AN: 43 cloudflare.com. 7687 2371 13 2 32996839A6D808AFE3EB4A795A0E6A7A39A76FC52FF228B22B76F6D63826F2B9
+cloudflare.com. | 48 | 0 | 1 | AN: 48 cloudflare.com. 826 257 3 13 mdsswUyr3DPW132mOi8V9xESWE8jTo0dxCjjnopKl+GqJxpVXckHAeF+KkxLbxILfDLUT0rAK9iUzy1L53eKGQ== || 48 cloudflare.com. 826 256 3 13 oJMRESz5E4gYzS/q6XDrvU1qMPYIjCWzJaOau8XNEZeqCYKD5ar0IRd8KqXXFJkqmVfRvMGPmM1x8fGAa2XhSA== || 46 cloudflare.com. 826 DNSKEY 13 2 3600 1801284941 1796014541 2371 cloudflare.com.
+cloudflare.com. | 59 | 0 | 1 | AN: 59 cloudflare.com. 3600 2371 13 2 32996839A6D808AFE3EB4A795A0E6A7A39A76FC52FF228B22B76F6D63826F2B9
+cloudflare.com. | 60 | 0 | 1 | AN: 60 cloudflare.com. 3600 257 3 13 mdsswUyr3DPW132mOi8V9xESWE8jTo0dxCjjnopKl+GqJxpVXckHAeF+KkxLbxILfDLUT0rAK9iUzy1L53eKGQ==
+cloudflare.com. | 2 | 0 | 1 | AN: 2 cloudflare.com. 21600 ns6.cloudflare.com. || 2 cloudflare.com. 21600 ns4.cloudflare.com. || 2 cloudflare.com. 21600 ns3.cloudflare.com. || 2 cloudflare.com. 21600 ns7.cloudflare.com. || 2 cloudflare.com. 21600 ns5.cloudflare.com.
+github.com. | 43 | 0 | 0 | AN:
+github.com. | 48 | 0 | 0 | AN:
+github.com. | 59 | 0 | 0 | AN:
+github.com. | 60 | 0 | 0 | AN:
+salesforce.com. | 43 | 0 | 1 | AN: 43 salesforce.com. 21600 61000 13 2 0B443F8D714F5D78A993A9DF04385CBE90F2E62DCA5E8F5C4AF097CE3847C768
+salesforce.com. | 48 | 0 | 1 | AN: 48 salesforce.com. 1308 256 3 13 Y2q4vpoBYkeRbvsDMzpEJs10GEPEtu90hlAVIlD9XD8nnpcEM4WOVBgR0/fOjavvw5mkwrgHb1nylySNNthBag== || 48 salesforce.com. 1308 257 3 13 V/8mE5hPH+3R9Rv+TPVp5kfLPGhBnRd4agfviI7tG5xCq4XWpHMA2Qm5CycAz43vuzqlEieYEYkp4zLe7Mo5UQ== || 46 salesforce.com. 1308 DNSKEY 13 2 3600 1798567932 1793380924 61000 salesforce.com.
+salesforce.com. | 59 | 0 | 1 | AN:
+salesforce.com. | 60 | 0 | 1 | AN:
+zoom.us. | 43 | 0 | 0 | AN:
+zoom.us. | 48 | 0 | 0 | AN:
+zoom.us. | 59 | 0 | 0 | AN:
+zoom.us. | 60 | 0 | 0 | AN:
+slack.com. | 43 | 0 | 1 | AN: 43 slack.com. 18452 296 13 2 601D7EC07E7DEE6E1AB6A3E5B2DA170F8353375FEA63AF2B732FAA5A22898EA0
+slack.com. | 48 | 0 | 1 | AN: 48 slack.com. 1048 256 3 13 z23m46VeJZMaLw1ngA7/6Y5w4bUngQH+rt7pXqFojS46AEqRGqyZX1pALyZS6j3GnGPgf9nfMb8lRYjj4GXS6Q== || 48 slack.com. 1048 257 3 13 yEle+c4KxMSOtdzZSLZ5CPduOhcE/l2nrAguCwDCP8iZPEhF/HDaMX76iMBsA7PLNdGyOtw/i8IHH5QYfucdEw== || 48 slack.com. 1048 256 3 13 FezCgkvFxXZ8UHG6+TsukMueLVOsmL6mm9I0saO06fMhHo23E9VykK+vY/OFmIw7YCObI1UXok7DsiGfo/nXew== || 46 slack.com. 1048 DNSKEY 13 2 3600 1796580000 1796540400 296 slack.com.
+slack.com. | 59 | 0 | 1 | AN:
+slack.com. | 60 | 0 | 1 | AN:
+okta.com. | 43 | 0 | 0 | AN:
+okta.com. | 48 | 0 | 0 | AN:
+okta.com. | 59 | 0 | 0 | AN:
+okta.com. | 60 | 0 | 0 | AN:
+cybozu.com. | 43 | 0 | 0 | AN:
+cybozu.com. | 48 | 0 | 0 | AN:
+cybozu.com. | 59 | 0 | 0 | AN:
+cybozu.com. | 60 | 0 | 0 | AN:
+yahoo.co.jp. | 43 | 0 | 0 | AN:
+yahoo.co.jp. | 48 | 0 | 0 | AN:
+yahoo.co.jp. | 59 | 0 | 0 | AN:
+yahoo.co.jp. | 60 | 0 | 0 | AN:
+softbank.jp. | 43 | 0 | 0 | AN:
+softbank.jp. | 48 | 0 | 0 | AN:
+softbank.jp. | 59 | 0 | 0 | AN:
+softbank.jp. | 60 | 0 | 0 | AN:
+mufg.jp. | 43 | 0 | 1 | AN: 43 mufg.jp. 7200 61189 13 2 81DEEDE013DFF3B86E6E6F43037A366C21D0CB1E5B160786550261E0A0BC3807
+mufg.jp. | 48 | 0 | 1 | AN: 48 mufg.jp. 3442 256 3 13 apQpT1f6F4ppY/rjm3wEYu49Oiesy8WvQRik3vJWQCEFlrXzWZ3Y3ocDyGD86Q/kbZRp1+zwXTkPuLhTEUbuNg== || 48 mufg.jp. 3442 257 3 13 1IopF1bkMEfoukN06TOoe2062ZCeHeGdVtwpWQgzye4saw0LUIuH0hmJY/roNe/xov0aVJKo6zq9fWODEkC5dw== || 46 mufg.jp. 3442 DNSKEY 13 2 3600 1801617271 1796427871 61189 mufg.jp.
+mufg.jp. | 59 | 0 | 1 | AN:
+mufg.jp. | 60 | 0 | 1 | AN:
+smbc.co.jp. | 43 | 0 | 1 | AN: 43 smbc.co.jp. 7200 26743 13 2 DEFEA52D45EA2CA04A3E84DBD5645A99175D08E51EE8076C7D63BE944172F50D
+smbc.co.jp. | 48 | 0 | 1 | AN: 48 smbc.co.jp. 300 256 3 13 FZcsWJQUsbZozKM3YMhuYpRQ9KfxD3GF9hsEL0a/W93nqxFGqHRuepm4xgCFEe+YEBdx9rrzbM/euYLin2Vx6A== || 48 smbc.co.jp. 300 257 3 13 6UpidGUw9JRGSqsN+noFqYO232kj1dV90sYZEmcWsWmzfio9TcxTnWAwUGBXPyIJFQavfQuKCrIH21igF5lwyQ== || 46 smbc.co.jp. 300 DNSKEY 13 3 300 1798967406 1796289006 26743 smbc.co.jp.
+smbc.co.jp. | 59 | 0 | 1 | AN:
+smbc.co.jp. | 60 | 0 | 1 | AN:
+ana.co.jp. | 43 | 0 | 0 | AN:
+ana.co.jp. | 48 | 0 | 0 | AN:
+ana.co.jp. | 59 | 0 | 0 | AN:
+ana.co.jp. | 60 | 0 | 0 | AN:
+jal.co.jp. | 43 | 0 | 0 | AN:
+jal.co.jp. | 48 | 0 | 0 | AN:
+jal.co.jp. | 59 | 0 | 0 | AN:
+jal.co.jp. | 60 | 0 | 0 | AN:
+rakuten.co.jp. | 43 | 0 | 0 | AN:
+rakuten.co.jp. | 48 | 0 | 0 | AN:
+rakuten.co.jp. | 59 | 0 | 0 | AN:
+rakuten.co.jp. | 60 | 0 | 0 | AN:
+freee.co.jp. | 43 | 0 | 0 | AN:
+freee.co.jp. | 48 | 0 | 0 | AN:
+freee.co.jp. | 59 | 0 | 0 | AN:
+freee.co.jp. | 60 | 0 | 0 | AN:
+sakura.ad.jp. | 43 | 0 | 0 | AN:
+sakura.ad.jp. | 48 | 0 | 0 | AN:
+sakura.ad.jp. | 59 | 0 | 0 | AN:
+sakura.ad.jp. | 60 | 0 | 0 | AN:
+biglobe.ne.jp. | 43 | 0 | 0 | AN:
+biglobe.ne.jp. | 48 | 0 | 0 | AN:
+biglobe.ne.jp. | 59 | 0 | 0 | AN:
+biglobe.ne.jp. | 60 | 0 | 0 | AN:
+ocn.ne.jp. | 43 | 0 | 0 | AN:
+ocn.ne.jp. | 48 | 0 | 0 | AN:
+ocn.ne.jp. | 59 | 0 | 0 | AN:
+ocn.ne.jp. | 60 | 0 | 0 | AN:
+so-net.ne.jp. | 43 | 0 | 0 | AN:
+so-net.ne.jp. | 48 | 0 | 0 | AN:
+so-net.ne.jp. | 59 | 0 | 0 | AN:
+so-net.ne.jp. | 60 | 0 | 0 | AN:
+line.me. | 43 | 0 | 0 | AN:
+line.me. | 48 | 0 | 0 | AN:
+line.me. | 59 | 0 | 0 | AN:
+line.me. | 60 | 0 | 0 | AN:
+japanpost.jp. | 43 | 0 | 0 | AN:
+japanpost.jp. | 48 | 0 | 0 | AN: 48 japanpost.jp. 3600 257 3 8 AwEAAbfoqxIWGuqf/1MT2vf5ZgeBXL0sG/c1tditYxVZIiAs0OLKJ+MREI24CZ384eZIbjRyxtn31waR8ohnvmt9r0AYimMwOGcNHg0luqf56NT8mzLNmB9khQsmXU2df4Y1niVppOCaJMVg6+mSLZZqkTL4yJKNJJDnn1gqWtVn0TvPSO08IB5/G6FqM4Ak+i0flXJPbB3Adk3JD9hky+UKw3JPsPrUKIEHBIE32icC08+u5XXH1g5056VZVnA8ZkdWFK72pjQHZ8VDRB6nd66VEtxJSKxj0fc/j9ZWbpyyZb/7wxEa6+xcu7bl2/ryIqUlVeXGHNM/XkNyhP9awBlvgv0= || 48 japanpost.jp. 3600 256 3 8 AwEAAeXClbk98xjfQstd4sQbrnUSQELpWJ5Zd4Io6zfTKxwDvPUB4iSLbvsHb+aplqjdGsoD4HmyP21BoGiLnRI5zrfYR6eK4wNPZ7xy14DgRMyx+LJuYMG48CQ0HlYlwPMA0WOAIUfka3+gBAnFKSpnrW1JNRKKoFk3jfeJu973xAx3whVhtQw8xeY3+bn8dRSHBkVVU+tQo9GKaGJyUY6uMU2WO/+hssUNdn/sgtMXLrYpsopKJrGV7sXAlFIAZVddj6uSp5NeThhFyxKsagturOifZ8yQWSfh0fqCyKjpw7jeIc05Euc+BIMMhcCJHLuEuRI/fA5bBaPJEVJvNwYMqqs= || 46 japanpost.jp. 3600 DNSKEY 8 2 3600 1798523897 1795928303 50971 japanpost.jp.
+japanpost.jp. | 59 | 0 | 0 | AN:
+japanpost.jp. | 60 | 0 | 0 | AN:
+kddi.com. | 43 | 0 | 0 | AN:
+kddi.com. | 48 | 0 | 0 | AN:
+kddi.com. | 59 | 0 | 0 | AN:
+kddi.com. | 60 | 0 | 0 | AN:
+mercari.com. | 43 | 0 | 0 | AN:
+mercari.com. | 48 | 0 | 0 | AN:
+mercari.com. | 59 | 0 | 0 | AN:
+mercari.com. | 60 | 0 | 0 | AN:
+moneyforward.com. | 43 | 0 | 0 | AN:
+moneyforward.com. | 48 | 0 | 0 | AN:
+moneyforward.com. | 59 | 0 | 0 | AN:
+moneyforward.com. | 60 | 0 | 0 | AN:
+nifty.com. | 43 | 0 | 0 | AN:
+nifty.com. | 48 | 0 | 0 | AN:
+nifty.com. | 59 | 0 | 0 | AN:
+nifty.com. | 60 | 0 | 0 | AN:
+ntt.com. | 43 | 0 | 0 | AN:
+ntt.com. | 48 | 0 | 0 | AN:
+ntt.com. | 59 | 0 | 0 | AN:
+ntt.com. | 60 | 0 | 0 | AN:
+ietf.org. | 43 | 0 | 1 | AN: 43 ietf.org. 3600 2371 13 2 B1AE88AFF068DDEC3F7FF662F47D6599C74134425C67106E6C203942D6227EA4
+ietf.org. | 48 | 0 | 1 | AN: 48 ietf.org. 3600 257 3 13 mdsswUyr3DPW132mOi8V9xESWE8jTo0dxCjjnopKl+GqJxpVXckHAeF+KkxLbxILfDLUT0rAK9iUzy1L53eKGQ== || 48 ietf.org. 3600 256 3 13 oJMRESz5E4gYzS/q6XDrvU1qMPYIjCWzJaOau8XNEZeqCYKD5ar0IRd8KqXXFJkqmVfRvMGPmM1x8fGAa2XhSA== || 46 ietf.org. 3600 DNSKEY 13 2 3600 1800423041 1795152641 2371 ietf.org.
+ietf.org. | 59 | 0 | 1 | AN: 59 ietf.org. 3600 2371 13 2 B1AE88AFF068DDEC3F7FF662F47D6599C74134425C67106E6C203942D6227EA4
+ietf.org. | 60 | 0 | 1 | AN: 60 ietf.org. 3600 257 3 13 mdsswUyr3DPW132mOi8V9xESWE8jTo0dxCjjnopKl+GqJxpVXckHAeF+KkxLbxILfDLUT0rAK9iUzy1L53eKGQ==
+ietf.org. | 2 | 0 | 1 | AN: 2 ietf.org. 21600 jill.ns.cloudflare.com. || 2 ietf.org. 21600 ken.ns.cloudflare.com.
+iana.org. | 43 | 0 | 1 | AN: 43 iana.org. 3600 2234 13 2 005B228CE3DAD3486F713EBB9BB6F96A53839BD0E2F5A999D3400E1B7355CE8C
+iana.org. | 48 | 0 | 1 | AN: 48 iana.org. 2208 256 3 13 NOKg+5zvAifVuowb2e5AmNHKlFPYN8N/uHE3GEGeieoorvQ+oyYYbUZM0sxLVBqM3Ae4yPP3gHYFkDsdQDGzTQ== || 48 iana.org. 2208 257 3 13 ShmRDG25b0nhrnRcBavHgaSO+vmS+46ZiZ+lQJd3UWXQrl/NWSg+CBBaqSTBD1N9eHthbudy+9QqEocCRUcHKg== || 48 iana.org. 2208 256 3 13 RH9v4vrfsDX6BNHgbNU+eGNImA4nOvfZPqbU14GH4oirVkQO/mvMkW8VTHNTzFunIA2uMyiMcaGTwFcemZQTDg== || 46 iana.org. 2208 DNSKEY 13 2 3600 1798133203 1796309886 2234 iana.org.
+iana.org. | 59 | 0 | 1 | AN:
+iana.org. | 60 | 0 | 1 | AN:
+jprs.jp. | 43 | 0 | 1 | AN: 43 jprs.jp. 7200 7240 8 2 E147A85589E24FE0DBB5980C73501B5DD656BE5550714F150BE574AE8777B77D
+jprs.jp. | 48 | 0 | 1 | AN: 48 jprs.jp. 13624 256 3 8 AwEAAfIlbvUKedu2o68LkkF9kRRIfWH7d+QUfOECMxO8C9zLxzuvoApRddOi/Zqw3a711hSWznIg7e64TQy1jKVDsfYC2lKsfttnKsVFbWM2ra6pSvkM9mlRZS1kTPWDi6z6fPJ3VBXmfCAp/brubdq+JB0bM5ycjQ+8wM4Q0sokAfKR || 48 jprs.jp. 13624 257 3 8 AwEAAcmfhDGesW94oy+xPJTdEsYsp+w1y4t+MoteuhEvJ1PAhuVCf6uy5fC9uu0ctxgtPb19ZOzE5HZOvWHJ4TixEHQiJHAsqB0izTiWM1Sx00PQdvAJamBOgFbjprTAtDaRR3lTQv/8tiFlLxPyYK/FMS+BZb9QBFU79RhjtJQaERV/bkc/J6FEc8DA11algcVBpP/X9SnyussY5J/6FBU95GIJCfZIDavg0uGh/43o91Y7DS4AtEJEtzBBRVcIln5cdE7Gf9og+WEagqhU9vcr9pMPxsx53JWYEiHbq1yRCtW7RCZ8p0kDuc+UVwYNZ2LnwzsimnRzvD2TlBMtLgKqxas= || 46 jprs.jp. 13624 DNSKEY 8 2 86400 1799029803 1796437803 7240 jprs.jp.
+jprs.jp. | 59 | 0 | 1 | AN:
+jprs.jp. | 60 | 0 | 1 | AN:
+digital.go.jp. | 43 | 0 | 0 | AN:
+digital.go.jp. | 48 | 0 | 0 | AN:
+digital.go.jp. | 59 | 0 | 0 | AN:
+digital.go.jp. | 60 | 0 | 0 | AN:
+soumu.go.jp. | 43 | 0 | 1 | AN: 43 soumu.go.jp. 7200 17224 13 2 CC67B7AED67553A14FBF9B7A75BE4553FCB12FEE5DC2902A25673CE9F04EE899
+soumu.go.jp. | 48 | 0 | 1 | AN: 48 soumu.go.jp. 3600 257 3 13 VeLgrxAPcA7yuCM/Oa/5+eSZGnkUXamgDu4lrwQuP1CehQ/u4UnW9n6QdlfnXXMfyFFz5OdTrWoi51KIsXBbzg== || 48 soumu.go.jp. 3600 256 3 13 EUXa4xYRELt+Q1+0oVFGxe6ivpUIauebtybCLNq5HS4bB5Ca1TYTMYMKhdZwmOyQc72K8hfpqcKyo04BOce0Tw== || 46 soumu.go.jp. 3600 DNSKEY 13 3 3600 1799222439 1794038439 17224 soumu.go.jp.
+soumu.go.jp. | 59 | 0 | 1 | AN:
+soumu.go.jp. | 60 | 0 | 1 | AN:
+nic.ad.jp. | 43 | 0 | 1 | AN: 43 nic.ad.jp. 7200 10306 8 2 AD18F839DF772FBC9412E52E83EAF75934C8B96C906AF4B0D884EEF3D825D2F7
+nic.ad.jp. | 48 | 0 | 1 | AN: 48 nic.ad.jp. 21600 256 3 8 AwEAAaCMyYR0zIwdvoDj15/MoZwGW0/Vy8JFjPnDepePnkoQUTZBmPr4WqoyNjxuIMTzY88HA/uezlP0Bf94Lda75yPgecuq547P3J1aT32QbDuH9NLWovkn5fPKHkHKbJQcM1F+Z9bLuUVIuf0RSeVg9frnymBYrDTWhHf+2oYXEEUJA7dpmQOrBIrNWsn984fNbsy9zSXW4Ewgb2ItPpFGeUqS7hvtVXc4yRn3Hb3ZdDhHsRiqeUExpwBvzyEMJqiQsHOnkezDHi45WFoLP6JrRhnYSIYsFL1bvks2G/CxlOc5h/dADRY+tSBIAWNNIWNj2wu7Mygnuo4FzmYVMlzHDuE= || 48 nic.ad.jp. 21600 257 3 8 AwEAAc5fDpF+KAXK2RBL6WaDmSBeUGq/gw1hfMsZctoNyMRUfbLxbAyV0beSxz5zi846Q3I9OS8Y6lzKHHFbal6ZSFYakEm3ZhUWnkkvNH41FfmlLDhT138DcFoSDmAgvvWvXEvAL8CeRD+xGNXbxra67hqBdrdISq3JW/AD+mGjt3Jow/flkWYJv0k4pK2+Jypw+VBUKjR8plczesVZO/jUJ9ekHqfCqikh2hahcCJd30gzzfudZCbWUeWBHVCxXIlQ5P7vHDodD+1NWK0NbYEV+syaPWcbqusT3SLUzqBxGTe/10gM14uWF6V0Vu7bnxDPdhWdFdeVUg0ZN6M+Z/TgrfOnfOQ/G8DjsPh6lAh6Ad+wIvvvyz8ywnWRCoNZrwTnJ1DgTW5/XbS8NvH9QCkxyIA2D5BuJ0WHvGBsSwc93W3gDn3DaDZclhqFpss6SEeWFUsv6A1kydlflvxJqQ47Hjq8zHQL8ze8iWln7gWK5UXnW9Zp4IL6jswkq5SiHZKqSTvuo5qasbcArvmTOdHnTg/vToL0lM/DFfKHK1f6vB2I1086dhcgyPbiLEGjdwhhtMWp2botEe1rwMo2g9s4f6wKyCb7mJqwAaDNeLZhaI6s1hLbF38X4l2EGY2ZN5t/rKBXiREoLdhM+fg13LKQkWiPrHzmXHca1CiHJzRuVVEx || 46 nic.ad.jp. 21600 DNSKEY 8 3 86400 1811124728 1795572728 10306 nic.ad.jp. || 46 nic.ad.jp. 21600 DNSKEY 8 3 86400 1811124728 1795572728 7338 nic.ad.jp.
+nic.ad.jp. | 59 | 0 | 1 | AN:
+nic.ad.jp. | 60 | 0 | 1 | AN:
+defo.ie. | 43 | 0 | 1 | AN: 43 defo.ie. 21600 20674 8 2 C7ED7A4C01C7B6C3EC896BE6B22BA857E4F1BC4CDCC205F1027E5957B5555198
+defo.ie. | 48 | 0 | 1 | AN: 48 defo.ie. 3600 257 3 8 AwEAAc/Fikm2pmfJZ/lmbxkpRYlo3mqi5fzXOnzcN3lQ+UVZI374T6h2J54NHQR82wqqhU92MICpF32ZjiTUenKqdZHTvf7vR2Y6nv62w/n+HPk8726+g4jIf0oCsVF9YAZJnR8dmH+84UGGwiz/Hm70/0ngbgbUGVPkE6ap2xYus/y1SiGT7YNxQ7NMx8s9uxF56cThGpyHISo/0gWRb3MOEpqPIGbMbl3fNOQciLjDhNygPrZ17w2bEV9d5VAtYi3FZTdmntCPUbu39LtQK16DHDAg3FGcRUKx9CDrQ2ZfzgI0aiyEJhlcqM61z7dSGwOCRfPe8Vq8QhEFqUHxR+2mrcs= || 48 defo.ie. 3600 256 3 8 AwEAAc5J8ymlI6FriPUgpQoNW8QxOgYrnJWGhVx4nTB38h773On0kzrJGAsVJAQ3n7P2q137NkcSXLdWtI+21kgBR2XjUuLN4q3pKTUsmO6jUlz30y3QU5jhTFAyzugkLzefmz3nQiGPCel/AcIwMx8EOfMUuEx5r91ZFR+tphrW3t5c8hDMso0h216Ac1VRSuXVIVxsTe+Ue/n3tH2UedBwuJLG2jQvpymMTST+SNo3QdCAVOY0sLNv7hfOW2/PGMuJMPQWN1yx6THwJRjZPXKjQmrBD24L3r9Ye4XVfq2vhuZiEypJKevltJDUBkMRPntPwpqnuMmHO40/LdvAsNZQndc= || 46 defo.ie. 3600 DNSKEY 8 2 3600 1798520682 1795926732 20674 defo.ie.
+defo.ie. | 59 | 0 | 1 | AN: 59 defo.ie. 3600 20674 8 2 C7ED7A4C01C7B6C3EC896BE6B22BA857E4F1BC4CDCC205F1027E5957B5555198
+defo.ie. | 60 | 0 | 1 | AN: 60 defo.ie. 3600 257 3 8 AwEAAc/Fikm2pmfJZ/lmbxkpRYlo3mqi5fzXOnzcN3lQ+UVZI374T6h2J54NHQR82wqqhU92MICpF32ZjiTUenKqdZHTvf7vR2Y6nv62w/n+HPk8726+g4jIf0oCsVF9YAZJnR8dmH+84UGGwiz/Hm70/0ngbgbUGVPkE6ap2xYus/y1SiGT7YNxQ7NMx8s9uxF56cThGpyHISo/0gWRb3MOEpqPIGbMbl3fNOQciLjDhNygPrZ17w2bEV9d5VAtYi3FZTdmntCPUbu39LtQK16DHDAg3FGcRUKx9CDrQ2ZfzgI0aiyEJhlcqM61z7dSGwOCRfPe8Vq8QhEFqUHxR+2mrcs=
+defo.ie. | 2 | 0 | 1 | AN: 2 defo.ie. 3600 ephemera.nmugroup.se. || 2 defo.ie. 3600 ns2.my-own.net. || 2 defo.ie. 3600 origo.nmugroup.com. || 2 defo.ie. 3600 vertex.nmugroup.se. || 2 defo.ie. 3600 unit.nmugroup.com.
+ac-5.net. | 43 | 0 | 0 | AN:
+ac-5.net. | 48 | 0 | 0 | AN:
+ac-5.net. | 59 | 0 | 0 | AN:
+ac-5.net. | 60 | 0 | 0 | AN:
+ac-5.net. | 2 | 0 | 0 | AN: 2 ac-5.net. 21600 carlane.ns.cloudflare.com. || 2 ac-5.net. 21600 jim.ns.cloudflare.com.
+. | 48 | 0 | 1 | AN: 48 . 27976 256 3 8 AwEAAcorNxNc9t0ue1ZenPjVMRujlQ2YLBJ0pR/4XMjHby9vr03cRxFSKnWpxeg5PL384D9VeqdS1bjrGyTsHtoagzI3NiXFd8sjHMOnZxu5pp/+UBIg7tasYgVMMdUiM1Yu/c+t30d1Qw/v6NYLNnOnywTu6HuUh7Y1sZRq/GZcrxLENXHQoyKpOrOr8R3+qd6wK69IKB80ZBZtkX9rdEqKJk+yYXjEZzZ0zkAFthmNgCreAoU9PVlU66dyOsaLjf3wKUlUm9SNOKs+tK6LuSmRbK6+1T/tPaRaMBSEuv2G6vXfnJ1uyMbGvtpRn/YDcvTjrp6DzE6XyF44QdwJ3oKx4ek= || 48 . 27976 257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3+/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kvArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+eoZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfdRUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwNR1AkUTV74bU= || 48 . 27976 257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/cidltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHbGiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+siFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqpdVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUeayffKC73PYc= || 46 . 27976 DNSKEY 8 0 172800 1797811200 1795996800 38696 .
+. | 59 | 0 | 1 | AN:
+. | 60 | 0 | 1 | AN:
+com. | 43 | 0 | 1 | AN: 43 com. 1331 19718 13 2 8ACBB0CD28F41250A80A491389424D341522D946B0DA0C0291F2D3D771D7805A
+com. | 48 | 0 | 1 | AN: 48 com. 13674 257 3 13 tx8EZRAd2+K/DJRV0S+hbBzaRPS/G6JVNBitHzqpsGlz8huE61Ms9ANe6NSDLKJtiTBqfTJWDAywEp1FCsEINQ== || 48 com. 13674 256 3 13 vBLLq7dP9BoGpst/jDPHSoy1MHEYoXggjw+7v2yjzLWZg6CadVc4aIUSF2VO2o0Gm0eAIAgOt8seZnzFOEDBcQ== || 46 com. 13674 DNSKEY 13 1 86400 1797606155 1796309855 19718 com.
+com. | 59 | 0 | 1 | AN:
+com. | 60 | 0 | 1 | AN:
+net. | 43 | 0 | 1 | AN: 43 net. 51269 37331 13 2 2F0BEC2D6F79DFBD1D08FD21A3AF92D0E39A4B9EF1E3F4111FFF282490DA453B
+net. | 48 | 0 | 1 | AN: 48 net. 14791 257 3 13 HiBoGpzDRAgrDmUXXTSnl7jCX6Hx5bzkU2jSxMbVI01yS+13EyOghnCidBXU0bH2gi2w9GhYGacpU6CrtwoFNg== || 48 net. 14791 256 3 13 +SOkIHiC7ihn7zDtBW2OjVOgnvv+y4zrbhkcbrmTKbXuMlFBsDcQ8g7ueXi963q+jdSwuGxVkF6buS2GzFxbew== || 46 net. 14791 DNSKEY 13 1 86400 1797606635 1796310335 37331 net.
+net. | 59 | 0 | 1 | AN:
+net. | 60 | 0 | 1 | AN:
+org. | 43 | 0 | 1 | AN: 43 org. 42650 725 8 2 EB3881030D9D34BB7BC40DDC5A198E7C830804C03FB6AA982592946DEB27BEBE
+org. | 48 | 0 | 1 | AN: 48 org. 3599 257 3 8 AwEAAZz9f/tpl0utB33T6vZ6ReZ13c5OLWJIna/GqJFKYvw0JSCDLqf9zGXOOstWdzuEgpiubfPh3gMi2xMRIv8qMnk6Xio57uxLRcM6mNV4QWqH4eczCd/TGj+IsucFs4+FEPQ0LwcNR/X4xzkZZjwcfFPeZafHFbKB4Nc7aYHeTs8mbTXuYUcJIDNS2JlqlrDM1qAfVUxR0/GyE/is68igxwR0MswrBF1d2YMYGElmK5EktwPYzwCmptQBa/A+HMcp9FM4Xug/NoLZbffbGTLGnMw0PHZX//8h0Cho2p8GvGVzXARBOmzTkmdgxz2yRIQOOuL6MyQZKUv8/h+AZ5Xudbs= || 48 org. 3599 256 3 8 AwEAAbGCRlMxb1wffcDpATrGNnTTj+HttrvOWlaSZJlX+PGUtlg1vB9NqeMPBh6ysAEtz2bng8MbWjfmEnKtAQ3u2961s2ZzPeBRfC5b8dAeqaOinX3xqxHd6Bg9LODThq8vcSpXngr9Nvyw3ZAezS/9CSKAMdjXRegf4iYini51Vjxf || 48 org. 3599 256 3 8 AwEAAb9DfM5jwCx0XxAfjywbkNuRiTXfIjQzDEPnwhheRXxKOg/VVDB924kl7VL14VPlzPap2jb4Cc0G6k4VxUnUKIfLb3GtmREe/Y3Pbi6v+EkQHyznlNQ7EBCEEhlC5PMeMJmian3JsZ8+hMNwbyinHUXTrwPMdp+npv1FI2a8k815 || 48 org. 3599 257 3 8 AwEAAexZJ/1wfyNCxNPrTZizaG7UlibGhP+AyogR6bqjptKweEgE4gD8GxRQJkt+Fn5pCoNqzmm1ZnEoKqvm93uOYtbKkYQDGH+W69J66MSKpgIyS+mT/4iaXn+lpb5o99l/sf7lHMa975O/fqN6aPUll4hUbN2T1LHv6HzQuQCtNRJA8jHGwX5q0NMmh2Z+yaG6B9cISerje9l5L+ID2ydJ6zXquYteoIUvX2xzqnXCdHPSvD+oL6R/weW+tztdFS1hok/1z3tn5NzmcaOLll9nXniCozEpLFEGPswyvtphWgCYhI8bBTqhUsIwfIwLSBQTEg2oCX7sS5CbXg44OqwhIW8= || 46 org. 3599 DNSKEY 8 1 3600 1797614249 1795794449 725 org.
+org. | 59 | 0 | 1 | AN:
+org. | 60 | 0 | 1 | AN:
+jp. | 43 | 0 | 1 | AN: 43 jp. 49559 6961 8 2 0E3440E8EE2675CDC029402FD73C0E3615AD978DE3692B9B161ECE823ED3580C
+jp. | 48 | 0 | 1 | AN: 48 jp. 10426 256 3 8 AwEAAe95QDZhDi914PjKvqa5YfbV4lgqGX3bfo6cKMs6xbRpKLRSKk0Ncr416yTLXMlaHIfxwMX2f/mnmy2scpW40kkv87HI+LxpdQ1cA2PqjMHHW+h7tKW/dPfRqKm4wMnULg5Mfkr/MVo6Efkpf3HxRN3gWOquzTJY0T7tjQVY97w3 || 48 jp. 10426 256 3 8 AwEAAa1B1+YBZaRlLkKcgqmyhSwZ4D6TOYBiLgDaD0BKk/686K9OsqitAz2q9a07gv7e0fRLijYFItzoZBmHmz82Zd2TeLx0E2/mgq9hK23aYmx90f8TiRB8iWcExKegj/SMBZRcs/qJpEnbchpO8ZXKKPdRBJ1+gsi0ZaWdHFLX4ecn || 48 jp. 10426 257 3 8 AwEAAbtax6347cq+YmTUuTQ0AnLsuxFeAWKbBdlG3PsScOURwuTDt/bgZd5uiuahrqh9vOVewGDJ240WMETxUbX0QXiPQYw6ecFyAmocXlTPBEXaM+qPwl3amZrxGyiyJxEbtsVN30s657869INtCx6FhPd/6REExn4YhBlOdU1oq4eIvmwFPha3Acvcf9L22+B3NQbHuR2GUt/osssQEUmv0/61g2B17hfuTOnssXyllq0vOg/ZZRpiGe5lwHalGiw2hyHXrV+j+g3bP6ieWKTrMvx7yZhKHCrq6bVOheDfQYZyonNPVLxXMgzwoF0T6CIN3kG3hYUdJxEa26TYiIx+hhc= || 46 jp. 10426 DNSKEY 8 1 86400 1801593900 1796323500 6961 jp.
+jp. | 59 | 0 | 1 | AN:
+jp. | 60 | 0 | 1 | AN:
+us. | 43 | 0 | 1 | AN: 43 us. 84609 59017 8 2 7DAF469D42B5D8E5537FD4DD4B6057710E9A61F72C32EB7FB6526F52277EC2B0
+us. | 48 | 0 | 1 | AN: 48 us. 779 257 3 8 AwEAAabgSGRWwpR24imYq+0K0s7OscAlXB1k7h6Tm3pFaSOKbbE5lSNQ6Cm2nIQbkQAJOyvq3P8aenAWH78rychEvtHBSqh0f9onF1Bnhsmd7YBfvzUMD56LS7Z8nIcbl48aq1XLL1WURV9TcHr6hi+dMFL2Sa//3Zoo7O0yMuaaV8J2g9bVu4deQK16au7GORazI6469rTUfXhWPFkJa6BvFi/DMcJNy+6Jkbh45WuY0bxj/M5LBR+sCe6zH3+vpu205OtSQT4E4TXvUVSCOIlNn3lIw43twJO73exKmhphtjQ+AhRwZtrgCqDXd1Brt/EEdzdmyyd/eE6pgxJK6bib8Hk= || 48 us. 779 256 3 8 AwEAAatbrQTiZd0FdSVbnkRFiU5jf9ACOPc4M0CK+G+Gla4gH3ClPunwqBJhvRtMkKdhGE93lMuzjNkGakBrkFvzwHtIw9pWLxum2Idysf+JxdhfSXNNYEzKcP0lCIjWf+iY2rtXoltVLxgT2skvDgmbwq+a3Cb/7CAB/SmFRCl8tQJ4YpJlkHiHPbWXljjiPWsj3/52hv45GHKQPi4vRzPeaw0= || 46 us. 779 DNSKEY 8 1 3600 1797352765 1796141486 59017 us.
+us. | 59 | 0 | 1 | AN:
+us. | 60 | 0 | 1 | AN:
+me. | 43 | 0 | 1 | AN: 43 me. 179 11657 8 2 104FA3CADF5B1A6F3892EEF5494E505455FC390E0229CB4EFC0DDC3CA1A6282E || 43 me. 179 45352 8 2 7708C8A6D5D72B63214BBFF50CB54553F7E07A1FA5E9074BD8D63C43102D8559
+me. | 48 | 0 | 1 | AN: 48 me. 1553 257 3 8 AwEAAcEDvjoqpHaGqwG6GyN5n/EI0MBTDf41zr3TILeryFHRq/GRN40VUSfhf7ApYoOFSCs0rDsEIJPWCXV0s27id+MdIAAycocbx20XYtqzM5fqrpfYU5MtpalohqG3xhvFL80fHyPHAmpI+hsZDLi5fUK0W0mUjEUYfv7Dx4Z4EmJ6AiDlSXw27k6SRS+1wb2i3Orr9xwOOQmmGl1kmN/EHHHNBBLbv0QuQ8N4yftAQ6FSPP184yDOKfzmBttzqMeBULmAjbi7cYmIWNekjq2IcPNktuJxrGQv4xYN47xEtaicz54h4q5ah3JT20lfYRqKFqZX962a65BtW8nIbyiDte0= || 48 me. 1553 256 3 8 AwEAAfWWI4LxFi6hYf5g10ruhTzlnAFjr4+Tk8upO91FhCHvyzrtGCA0zfrUfiTV5awkBaCBYNdGeE3ZL1BpfUEwk+iFd1uHy1e7el94wx0C04Va1emCmgD96YlWwVVLN2erDM9h5CwAIy7FF9qw1q5IoFJMB76BMoJSrFcdKLF5zjLt || 48 me. 1553 256 3 8 AwEAAb6CLWB6Rq+Pz4SpywqliqY+f4Sc8yHdGd/z1tNWVG1+uPJBcWwy3sMiXmSUPjfV4G6dcM+lU/NBZSfRdwFfHExOO6M5TQwmViyLiDLX/7ShlIc5X2VS2Xj0ni+OdfcKMHnwkyzaOsu8vJj3hRswDxSJe3PdZYU7hsyKYq8NkMfX || 48 me. 1553 257 3 8 AwEAAdgKF10Z2dzHWlUhklhFvaB7dUsSWhZYJQ0A/oSzfU/SmEL/2UgzbmRWa2veGLHat9tL5yyC+S+W/sOF7vPjj+E3phYGPyBqqJOldJVxgMSadOBKexFdyE3Wxvj0db0ybvxcnujHefR0WATrkBhpGcjd8TYww2svxxiqSNDDDIQtym7a8SNllGuPtTF5fTOK5UvQOUI8OX30Za1L27+Z/o7p0ebpOliKJ35uAVZ4Gd8gZ7mxoxJOdujlYAk5u2Eb13RowC2jD+Ma1kvKQK0GY9HhYyaLShdORinETAeORya6dyyC9FdXErg+s2s5WClrEY7u0e+GjGitY20a29Bqj/s= || 46 me. 1553 DNSKEY 8 1 3600 1797886838 1796067038 11657 me.
+me. | 59 | 0 | 1 | AN:
+me. | 60 | 0 | 1 | AN:
+io. | 43 | 0 | 1 | AN: 43 io. 15143 38690 8 2 CBBD98BAEBCB9D11549EAC108A886477BCDA920203171AF252FA392244AA3A1B
+io. | 48 | 0 | 1 | AN: 48 io. 1692 256 3 8 AwEAAaLKt9MqfC7gbAsdF1Ic7cjOsHoKw13bAgW/YyFP2I7MEBJwdlIJ5qnChMgmzoF9hYNNPsGTH4vzP57n1IsfakPUsC5SXpjXxfWb5FVkmlDecj1KDNiB3S67pGYDRl3DKOAsbNkOI+ESXsJG6dGgnxVdY5cESKNY2kz2SHA2v045 || 48 io. 1692 256 3 8 AwEAAbVN4merOsI+7SogMySBo5hFYd7scbXjPADbHfNXggfe9rB+PbYTkY7coO4MY/Uq7sC5CMfrStpdi3bvhNtUAvIDrPMiYL+PQk3qMLSeptJT+JDmf2ZN4qKzv5Mxh/QOdfdYLVG4vAtMYsGkH1Yo7hJ237dWcWdbRdTx7cwPLly5 || 48 io. 1692 257 3 8 AwEAAdgV7ipvizPjJNDZ1O5Ea7hmp+qelixmzCqWbwPH00VOKvlEcWfM/PKGLt+Phj9jVJqDytWIm7Ff7+fUaRMPzMuUW2Z7ViLitxH4iNtKtwU+DMzdGpzRMXFAF1WdbxCF5lWoK0MHsIR5oD9VkwopkttyGnKjYhTDNObYHg8Mi5E9j0FjU4OEpKw6NbZduVKp2pRBBejm/8WKq0O1PukchMa6TQIJlYNsJZNzD1QLcKZWEup+fTvqzAWiK2Su6rlDC7rgwe6OjhrT2ejqlORp3h5S4WJGi3haUczvA/O5GYjhGmXxp5CJ01RJSYG0BsbY1tpEX+9Y4+GhS/nf8Qo0iDc= || 48 io. 1692 257 3 8 AwEAAeEq7xf1mGKTMMZat1vKp9JM2b86r0WkXJJHokIWULsqpIk881lS8H+KpvkYaWGJ9UGeoBai9Q+rvjR12YDZoVO8V3qoNJVFTzTOpe6AA9A6XgedL1mOl7zswAnVU7gUhsYLzMUfK2yruVs/AIgzyfPw1eLG990HvsFfk/IYWfS7a9euPkPNgRtor7YqKc7Kl40eSF4xWEm/tGBrbnkplEQhKh0ugw2XrjsfwitHtvI3QQwNGCz2yvsyve0jYJOXvf+JOZOpJTyqm0kby/Yxnr9KzzEfAyuObGwHrSOZf6eE8KjY1gdr9D4xYMWLqx/1j201mNgRLIVnQkSqIUOkxRk= || 46 io. 1692 DNSKEY 8 1 3600 1797612502 1795792702 38690 io.
+io. | 59 | 0 | 1 | AN:
+io. | 60 | 0 | 1 | AN:
+dev. | 43 | 0 | 1 | AN: 43 dev. 52274 60074 8 2 B942E2CE5AEBF62FCA59D05707E6DBB795211D540D8ADBA02E9E89E833424785
+dev. | 48 | 0 | 1 | AN: 48 dev. 204 256 3 8 AwEAAbSUnQpTEzCeyaQ/ZT54el075DE+ikckBjapGfVUSBp8/6r4iq9OQumX2970wzhwrHNSUVOXqeF9Lal6GqKGKQ2UwR4CBBRjhtXPZsIU2hK67Tbx6G9NgK1nsV66K1PQBUFnPIGuP8G62Rtka7jpW1isBGixu+8oYn4lNEppI3iT || 48 dev. 204 257 3 8 AwEAAYtM84o4wEWfgE0ywuvg89cB3uHoH705EtMkp4Xp32KSJNVPwQ9YNYc4TXoNd++9maW1QNu6n7zcpxRRPstCVGqEFsNVeJBurJGytLctzCK1MwiDAgq+t50h0FSpIw8kzroueTNWRKqQRXwp2CUjQMPvw/BWFgCXJVrbiypFXjWrRCKZJC8peLkRDhfEIxUc5iu4ar8eQnEjZeH8uvr2OcUfaz07BT9+7DnkAqpsg9ozccR4OQWmqmsd0w1O3Sjc3XkkLlmDMCLszwqkbPinzwSKwsDlk8SPNb79B7lcrTd0x3ja4hk403dgHpq1LpUOId21TNRHmKxJLZ7lTaIfya8= || 46 dev. 204 DNSKEY 8 1 300 1798163042 1796262242 60074 dev.
+dev. | 59 | 0 | 1 | AN:
+dev. | 60 | 0 | 1 | AN:
+app. | 43 | 0 | 1 | AN: 43 app. 809 23684 8 2 3A5CC8A31E02C94ABA6461912FABB7E9F5E34957BB6114A55A864D96AEC31836
+app. | 48 | 0 | 1 | AN: 48 app. 300 256 3 8 AwEAAZ78Ctj/jUkL3qhmPVJaWaMJGP4C7q4lB+eLPbaUg5iQi4vq23YkVo5nEQ+2zgqPCpXbV3p+jtpI2FIKkJtkecEVTr/Bn9xN05UIOSHff1EesHSQddwX+LJeIu8SoDVbBvUzNelEeP+GKI8WDti5jXmRxeiWMXL1htbHUq1IkVTl || 48 app. 300 257 3 8 AwEAAeSWFntkQ3U5pgFL6pXuXHktk6TolY0rFwgWjISISgYF1rgy735cD4DL2D4yMPbtMraL+GwzXgsSOQ4tzYs0iaZpRcNDWQXRZPqYfPVHhz/TGOXkRDBEpEJd88bR6sn0Jlz+PjMA2+oJQ0qEKjXkDybSuKAH5r8kE+yQqQQKuCQL0UVtR58usx8DvbPTuveHQwhurwRa5rH8W7unLDcE7Ojz1+9I0Pk9Do+2JqNFhtg2deTO+wI6I7EP8xAya254WzebAnjcnQnpecmI5NKGzMBV+dp24ckIxvIhF44r4+S4SSlRMPaRunlRF1egYHwlPmWG61fcb3VfwAaWE+vWvc8= || 46 app. 300 DNSKEY 8 1 300 1798173513 1796272713 23684 app.
+app. | 59 | 0 | 1 | AN:
+app. | 60 | 0 | 1 | AN:
+ie. | 43 | 0 | 1 | AN: 43 ie. 86400 5150 13 2 8783FAF3CC1A482638F1A822A92B6A0FFB791AB2A442232778ACABFCA26FEA31
+ie. | 48 | 0 | 1 | AN: 48 ie. 3600 257 3 13 DeycnS0cANDyPOLS3WDf9nT7Np998/vGpAJgBklk3QHFN11mtojkhro71uYvtoioiUBJqSj7GFLn+HyS1Mgivg== || 48 ie. 3600 256 3 13 BxoOwmHN2LvM3kqTjmoSIEfFBoL8sK9NrTCErVt+NO3XZV1pH0bvXo2yyfuSgS/fI8hqvItW09Z0SMynJozGjQ== || 48 ie. 3600 257 3 13 LCaRoxriw1uCYBtxRy97Ryflpgq/3VIxstdf9NQI4csXZjzyrPAXlf1nx9yJgGRlFugPrQ5mEm+BOmI4rgXGNA== || 46 ie. 3600 DNSKEY 13 1 3600 1797513530 1795107670 5150 ie. || 46 ie. 3600 DNSKEY 13 1 3600 1797513530 1795107670 13864 ie.
+ie. | 59 | 0 | 1 | AN:
+ie. | 60 | 0 | 1 | AN:
+de. | 43 | 0 | 1 | AN: 43 de. 18229 26755 8 2 F341357809A5954311CCB82ADE114C6C1D724A75C0395137AA3978035425E78D
+de. | 48 | 0 | 1 | AN: 48 de. 3600 257 3 8 AwEAAbWUSd/QN9Ae543xzdiacY6qbjwtZ21QfmdgxRdm4Z7bjjHWy249uqxCyjjjoS4LDoRDKmj7ElffMKvTWKE1qFKu0p8TUy4wyhX0M+m5FUjvQ3CiZMi+qY7GSHA5B+Zd73cidmnTeb3e8lso6jEsXg05/VZ2AyAqWF6FexEIFxIqiwwLk4UP0BwZ17Ur3q1qx9VSbPMyHgQ9d6nHUN1EEJsTDA2v0vKumsUyp74ZanRZ/bB/6IzpaaZyr5BLF5pSCNdbRNjVmkwYD0993vm79LueyOeibsoHRc16jhALrIJou1PFjdq7YQsYN0KtqRiJtaAfPprDBREpeamPuW/MnW0= || 48 de. 3600 256 3 8 AwEAAbTe1PJi8EgIudNGb+KRTxBL2aCu5rXkZ+aIe/TC88pwRdrXYeXODp1ihZWFop5CrbWRBLrk/YUPBE8aBc6oJP+58dSkdMLYkjSkmvdvYx+zXnRLWlF2bapxvZxshATJDfGjGbCiWxKEOoyRx3UhICtHC+cUSddsEvzfacUcBb6n || 46 de. 3600 DNSKEY 8 1 3600 1797232456 1796017456 26755 de.
+de. | 59 | 0 | 1 | AN:
+de. | 60 | 0 | 1 | AN:
+uk. | 43 | 0 | 1 | AN: 43 uk. 67720 43876 8 2 A107ED2AC1BD14D924173BC7E827A1153582072394F9272BA37E2353BC659603
+uk. | 48 | 0 | 1 | AN: 48 uk. 6338 256 3 8 AwEAAZZnxWbsKlCGcyA7VXrIR0OUXmOZO2w5lpluw2E8lIHcR8zrsmdnbEGMQvHxfgrp1vwWLOdzzeunWOjneMuGgk3UAq1nylYRwDuCv9bBwoAlYmq67q72DYvufbT4AyMMZ7ntPTQ//lhn2erVPJdnN1q/jebgnzDcauK2b0E1+Wv7ZJS66O+EBQ6sxy6AbaJu5hrfBnTtd037trCU5CAz0qoZuBhaEfKr8U2KowYOM0n6hIGpgLQ/0XuR5dvTcf/I3+T6CKGYnVF0nF5x4ZVPh9cq+KKE3YjuVMCMhRwLMmE384fsAjPn90c4gvpCzXbnfig/5SOfNRamF8Schoz11Bk= || 48 uk. 6338 257 3 8 AwEAAbOOWSsuXCZ8x/DBsz2tC/58YYi/qul9Mk8sJm5HyNYgQ0oyg6KIxaPvmqcHfyiwma9p+f8SjFZa/51zYQQzWK1flMFyNMl2YMHS/E+7NNa+f1DND23FyBu2VGrXf50c72KVG1s1qnlEusPbkBzh2zdYRJtiVan+P4OrPmwRfxwfsl7blNWJQkHg2Gy+WeAmAY7PFFlHeDqfYQCJ5bqXJzcvTbh1dPzWuBPeynjXFXCbC5msJQbLcm1KJx2cMNdJJxW9raXj75MJFtotwAGYi7UL285qqia1e6MWfbZKbSmBxkrliGJNSfopBeesJ6LjWHaj+5W/rJdjyhjv3AWNMHE= || 46 uk. 6338 DNSKEY 8 1 7200 1799401974 1796375997 43876 uk.
+uk. | 59 | 0 | 1 | AN: 59 uk. 7200 43876 8 2 A107ED2AC1BD14D924173BC7E827A1153582072394F9272BA37E2353BC659603
+uk. | 60 | 0 | 1 | AN: 60 uk. 7200 257 3 8 AwEAAbOOWSsuXCZ8x/DBsz2tC/58YYi/qul9Mk8sJm5HyNYgQ0oyg6KIxaPvmqcHfyiwma9p+f8SjFZa/51zYQQzWK1flMFyNMl2YMHS/E+7NNa+f1DND23FyBu2VGrXf50c72KVG1s1qnlEusPbkBzh2zdYRJtiVan+P4OrPmwRfxwfsl7blNWJQkHg2Gy+WeAmAY7PFFlHeDqfYQCJ5bqXJzcvTbh1dPzWuBPeynjXFXCbC5msJQbLcm1KJx2cMNdJJxW9raXj75MJFtotwAGYi7UL285qqia1e6MWfbZKbSmBxkrliGJNSfopBeesJ6LjWHaj+5W/rJdjyhjv3AWNMHE=
+uk. | 2 | 0 | 1 | AN: 2 uk. 21600 nsb.nic.uk. || 2 uk. 21600 nsc.nic.uk. || 2 uk. 21600 dns4.nic.uk. || 2 uk. 21600 dns3.nic.uk. || 2 uk. 21600 dns1.nic.uk. || 2 uk. 21600 nsa.nic.uk. || 2 uk. 21600 dns2.nic.uk. || 2 uk. 21600 nsd.nic.uk.
+nl. | 43 | 0 | 1 | AN: 43 nl. 19090 17153 13 2 C5DFDDC91E7532562A35F3C2CD30823894BE08F20101F1ABF45C8AB9739F3F49
+nl. | 48 | 0 | 1 | AN: 48 nl. 3600 256 3 13 VFfjx2knd1guNNJkL9oKV6wyy3Iy7uYJmTYG8r3zR7neKGKuiCggXG1GAcKWt5Z6/1GvtbD6efvjG4Q0QZNVxA== || 48 nl. 3600 256 3 13 ObMZD0WbONw5/xzfY63W7kn4yVhtYwgu7pjE9L4TAMsaAEpDVhGmQ7fA373thjkjjZTdHuQYg33kmj8A3wqX7g== || 48 nl. 3600 257 3 13 aeDdFmc/JLPyva7Y4bS2SFbfWmxaiSrnqwgs+D1PKSPSruxIRH+6gHLhJ4XYIzrSaT3uk6rsx3c5jV8U4B8O+g== || 46 nl. 3600 DNSKEY 13 1 3600 1798071622 1795606724 17153 nl.
+nl. | 59 | 0 | 1 | AN:
+nl. | 60 | 0 | 1 | AN:
+se. | 43 | 0 | 1 | AN: 43 se. 86400 59407 8 2 67A8E06FCEFDD9397F77F26C41ADE4EC142F299BCFA1827F0EF8FD87F2F63022
+se. | 48 | 0 | 1 | AN: 48 se. 3600 257 3 8 AwEAAccqQMsh1rhvB3IWXmWZpCrug9MEGCKGteLIvwppyHeHgeBBm3M0p5FV9ImquvxFCnBd6Eey3Vf8SzoTodZ3YrGF9WFve7bmie2MIBhFDoCep16v9lon0ZsKrOvoCkPbTT0iFCdrbdyikYcCfvvh303anvQeTCf3jy+bHOTleaqVaNRJiGv5NBsPKpfnnqBpqqKyZymSpwQXHtTeyv7iWwGl3cfP3U6sp711WvKkXy7Y2DJnC5T5owHWUy1ZPl4s+9DtuC2A9AWhOpDicguHYRfmyscjCbPOB8/tO5j+uECo67i7JjsiLjQTRyHuigUUBRag3Z3FaTXZBg/myaoUL0U= || 48 se. 3600 256 3 8 AwEAAbaouZKUVHSQi2RyTbeFmJ4OKFj6/4HbI4N+vq/Z981QQtxN9LdNhkP3f1dbfHCrmXNesr9b0PkBA7UoAbS6h3tHmWR3JNbSYx85jmx78eskGZdgdZ1xBLW8wK28qmkgKKv9psheonuJu1v6kFPYVVmLzQtNOe/cb2OoZntkX14iKvEaHT5mdCHJPY8DanH8kWLJB5ao2OrGL9JUEps0rTj8A5BQNWebSrge1pkfmB1FRZofb3IV0CuTqMEiW+xaV46DN/XDkIJNJ2nrn5ftCFKJxPtrNTrmRw1Q9tUhwxywvAcImKQMWyuhWb2Gsgr8LybioG2R+eNQWRs7eDKBBmc= || 46 se. 3600 DNSKEY 8 1 3600 1797603358 1796388358 59407 se.
+se. | 59 | 0 | 1 | AN: 59 se. 0 59407 8 2 67A8E06FCEFDD9397F77F26C41ADE4EC142F299BCFA1827F0EF8FD87F2F63022
+se. | 60 | 0 | 1 | AN: 60 se. 0 257 3 8 AwEAAccqQMsh1rhvB3IWXmWZpCrug9MEGCKGteLIvwppyHeHgeBBm3M0p5FV9ImquvxFCnBd6Eey3Vf8SzoTodZ3YrGF9WFve7bmie2MIBhFDoCep16v9lon0ZsKrOvoCkPbTT0iFCdrbdyikYcCfvvh303anvQeTCf3jy+bHOTleaqVaNRJiGv5NBsPKpfnnqBpqqKyZymSpwQXHtTeyv7iWwGl3cfP3U6sp711WvKkXy7Y2DJnC5T5owHWUy1ZPl4s+9DtuC2A9AWhOpDicguHYRfmyscjCbPOB8/tO5j+uECo67i7JjsiLjQTRyHuigUUBRag3Z3FaTXZBg/myaoUL0U=
+se. | 2 | 0 | 1 | AN: 2 se. 12933 b.ns.se. || 2 se. 12933 a.ns.se. || 2 se. 12933 i.ns.se. || 2 se. 12933 g.ns.se. || 2 se. 12933 f.ns.se. || 2 se. 12933 z.ns.se. || 2 se. 12933 c.ns.se. || 2 se. 12933 y.ns.se. || 2 se. 12933 x.ns.se. || 2 se. 12933 m.ns.se.
+fr. | 43 | 0 | 1 | AN: 43 fr. 63719 65381 13 2 8163ABF45792942CF4EE38CCA31F6A6832FCDC6D402338FC687827690C4132F6
+fr. | 48 | 0 | 1 | AN: 48 fr. 3600 256 3 13 uJKHOQb6OjNxF3/2eFaJrZBVbckWmrW+PtIZGxskAKHVrtdk9xe46mmA711v7gq4mOq9tEADQeCqLlxjqsQtBQ== || 48 fr. 3600 257 3 13 C8Q2nWGQPY99Cmln1/zSz7+peZNyxbCHDgisQqSnLXJ6rrfAGXYQdKMJ3SRY3zmBSqtW5+F0Esu36NTNXRaxIQ== || 46 fr. 3600 DNSKEY 13 1 3600 1799032020 1796446914 65381 fr.
+fr. | 59 | 0 | 1 | AN:
+fr. | 60 | 0 | 1 | AN:
+ch. | 43 | 0 | 1 | AN: 43 ch. 36993 58745 13 2 083ED7735A6AAD21D51CB0AF5C485055602B392435E92B2C13614A6BC8D46B92
+ch. | 48 | 0 | 1 | AN: 48 ch. 2959 257 3 13 af3VgrsVYa6Jm3d1lwsoCAEqQbeNpLUJ5kHjkUksCCPvubXuPEwTJGDUUbw9QRJtm6lBIAjbjtAccGemAgcyZQ== || 48 ch. 2959 256 3 13 GfBsU8PHSo7e9J0HZ1DwPANiqZ5VRHfQ6eq0ZvSag3K5OB6UPTX0ZdjHo2fxGrPRwU8jmlmjZsWACkOVRSe3sQ== || 48 ch. 2959 256 3 13 ylykkdXAMfP/kJpEMEAWDmlD5HpOeE5XwDae6UXBOoIkvL3ylHuBgI9Vf/WhuUS3OHZ7kxy7kcX4F10rKUpbgg== || 46 ch. 2959 DNSKEY 13 1 86400 1798193349 1794215349 58745 ch.
+ch. | 59 | 0 | 1 | AN:
+ch. | 60 | 0 | 1 | AN:
+cz. | 43 | 0 | 1 | AN: 43 cz. 86400 20237 13 2 CFF0F3ECDBC529C1F0031BA1840BFB835853B9209ED1E508FFF48451D7B778E2
+cz. | 48 | 0 | 1 | AN: 48 cz. 3600 256 3 13 rEfja1xq8FlXylT1jqS7jd9uu+IAy8//jlyTi4Ch8U0CVPW3MdI7IY+5kkZwVyBhPh0jnvf2GvwA7MUeyJIlng== || 48 cz. 3600 257 3 13 nqzH7xP1QU5UOVy/VvxFSlrB/XgX9JDJzj51PzIj35TXjZTyalTlAT/f7PAfaSD5mEG1N8Vk9NmI2nxgQqhzDQ== || 46 cz. 3600 DNSKEY 13 1 3600 1797272494 1796057494 20237 cz.
+cz. | 59 | 0 | 1 | AN:
+cz. | 60 | 0 | 1 | AN:
+br. | 43 | 0 | 1 | AN: 43 br. 86400 38298 13 2 9F2D4993F47B0F2751DE0007D70A2754EE532FE373761154D9EA7A8CB9D8EA18
+br. | 48 | 0 | 1 | AN: 48 br. 21600 256 3 13 znUE/bqvXAn5phC+qt1WAarJEYmNS5hB76hFk9AWU9y3YsvFe4at6rA4FNw70Rh7ty6ra9ndG+B06SNceLsbAA== || 48 br. 21600 257 3 13 VWbLmSaCrrQ0Z4ohG46qa5DCVTx/z6fFU560Rv8JRTKH/CzNGFpqE7F5KCxT9hnduoDJEi0Z5kgH66j1ePF9pQ== || 46 br. 21600 DNSKEY 13 1 21600 1797768000 1795953600 38298 br.
+br. | 59 | 0 | 1 | AN:
+br. | 60 | 0 | 1 | AN:
+info. | 43 | 0 | 1 | AN: 43 info. 86400 9986 8 2 8D61A24555B582725E925161677B74D76A164EE760D507F49308F3187068CB3C
+info. | 48 | 0 | 1 | AN: 48 info. 3600 256 3 8 AwEAAbrnqZVDoNECnjK4iUKvf/lJHhMLrQe/SpaHyF5nGuc+USkOkqj8V6eRVW1iSW6CCcSRH+7laIgDbp6a7b3aOcF2ts+Y6atLcB/+RQdlXLpjMoZiCmf/iW6zYyHICgCKqNhATu6vCB6w0kH2wqqD9AV1LJwt+dKzpTx4UI1osUEX || 48 info. 3600 257 3 8 AwEAAcIehVsobEPI8p8hMt9q+pYk2Ba6jynDojqiJ+6tfEcg9jOCAKB/uHwSqgae2+9KV29CmuQcHv0UwU0V9IQFEy1lI98RozFfbsD7qWR+F4OWbxgMWEHmJtJExKbqviw2AGjMbGuwNbIayLzXWPNKz6WlVrm6XxTrznGn9baVG5PDi8hgKSUmTiTJoSCgu8S9CRE6+rjdRWs/E3YzOo7MuaaJ24qJCOMbCtC/UKNTgS5UaJ3Oz3UE3LYosMU7XI1O+yFElCHB8DQkcsGpeJcv+J6wJwErwN2c7c4K9n5pwgrsn3fZX2nTxzzcsoDMPZEtTr137tBzwubxxtRUYuD33kE= || 48 info. 3600 256 3 8 AwEAAbS3Gw2/xHOGnOIcAhCrUf0g0EZ3wcB5+pDTrXxt1zQJGZtthGuhUb8wpml8BIIkeRxNdA2u1WGwbXDJ5STgt3tMGIWKTulq+w06Ub893R66tGiW86dq8q/ngsSz4NzLD5qDcEUauwPc9T/4zpSb8/AsbKuTazjVp38zgAf7LTlp || 48 info. 3600 257 3 8 AwEAAbuZtGrGCSgDXm8HVFjQpkqkBkTOVYLuFjcmJ1dM8byHAUG2qwbwadq8n/3ItMI9oWyf/v87mKmuizudAR4CgQDikutmTNumjeIY+EyLdLuaoxW987eWGAIhkhLYYv00ACbK+owG8QqBLOH7iC3QuXzHFRAc8c4Y3JstVThcXI7iM3dwDS8bSKnELYljSIb8rJQ3MR/zA6hXspAiXwtCHHLXVXaXguyYvQ2GFyVbaKPv8RtUWvwhitxafHl598QwLScw/Wt5rQxek/SXrLAbQ5b+qVkY8/3Ejo4aEy53y3bNhpLHusnaIJLBMcE2tqj9a04V57BSN2ZiZPIKa7c7rF0= || 46 info. 3600 DNSKEY 8 1 3600 1798148833 1796329033 9986 info.
+info. | 59 | 0 | 1 | AN:
+info. | 60 | 0 | 1 | AN:
+google. | 43 | 0 | 1 | AN: 43 google. 3456 6125 8 2 80F8B78D23107153578BAD3800E9543500474E5C30C29698B40A3DB23ED9DA9F
+google. | 48 | 0 | 1 | AN: 48 google. 156 256 3 8 AwEAAZmNfDGLZhzzhXhU0f2XrsC+G2LomYrSheIUhY8k1U1fuwJYH3LByzdt3002QJTe+MGfSMQnbEysLRM5htQnO7FhfpKNbxUCQmSQdRpt3XGoHI1rc1/bEiSKw4sVTzLZ+yUVG/kPTY9jkCFmax+4Pq5/OhFmV7W3PCbzkyKHUsu1 || 48 google. 156 257 3 8 AwEAAYsyyXIFs0vL26Ot1DUGdX+G/9qD030Ei85Vj27B1mvlDgSeEp5uckFfRjB3kj1oJDJ6iuEL/5ILXluaQkTap/SI18raPlNufS8ou/JS1vDkJBPVLMxN2Bb7fI7+Y+5hha+bu9k0GkgR1s1nkatsMDFj2eTK/TFkfM058aYZ7zew2so7EExMnQYdTZBHzdtcv5/5WhCt169w6dsjSLsSl4VOSohtrPuvakkQm7H7BI8SlqQo5WkDkkmgJsqURb6eTH9zmxqxeoxTgpi/RIeEkIjkHk0eLP/UfFc4yRPFUqZWmDc7UgH5gpM1mkYoHn+30cCBR6dqLWeX0TS+jOAkcac= || 46 google. 156 DNSKEY 8 1 300 1798148389 1796247589 6125 google.
+google. | 59 | 0 | 1 | AN:
+google. | 60 | 0 | 1 | AN:
+xyz. | 43 | 0 | 1 | AN: 43 xyz. 19603 18130 8 2 5AA5961266594CCEAC50949A99219FE004F130E1864A427143E9FF2E641CAC6F || 43 xyz. 19603 3599 8 2 B9733869BC84C86BB59D102BA5DA6B27B2088552332A39DCD54BC4E8D66B0499
+xyz. | 48 | 0 | 1 | AN: 48 xyz. 1813 256 3 8 AwEAAdxwKRPzwGisdCW3zq52Xauj13cM6PdRNDOlMtFKvtL3xBArrgCRFR4bS2ezEuKcjU4yEzxkm1sjoMQaSBNEevu97w7klH14kmryqD0Z4wsao1XOb7CxkkXAryTWZDnftMPvrSYb1pFjuGphgOzRGaCK1Bba7No+m+1/1X5LXNej || 48 xyz. 1813 257 3 8 AwEAAcvWCc5hliofE77l08zf5hFIsaIW6Miw03Ya4LiwEcJukQYm4vLBCD9HH/nyMp5fWbnCyPierHBTw6OBJTMX49sqKazNyTLsJXPjQQHVmpM44Uodq/jdqw6WViKPu0W5oXLDhEgEwUj58LAXMi0XSGwMu9P7ghSlqScPMiO6TWX53DfekBHi53rxRom0gN8zW6m3CcukUmDzIYhRvLThjxAV0olIlpuxibzsoesMcsTdRJetwCegGAWYqmIb/nCahxw3Sir4E21ybZdNhnHtZgcfKBOwegkhc1ZP8VI/fRuBhkNyXOIoOyk5fhOGgXeOglssAi64QSyMcuxRtemZTi8= || 46 xyz. 1813 DNSKEY 8 1 3600 1798798411 1796201011 18130 xyz.
+xyz. | 59 | 0 | 1 | AN:
+xyz. | 60 | 0 | 1 | AN:
+kr. | 43 | 0 | 1 | AN: 43 kr. 61955 64641 13 2 5CE9E65D92DCA71755A778AB80F8D6C57053AEA6CD57CB6B28B0A0581CE852DC
+kr. | 48 | 0 | 1 | AN: 48 kr. 14329 257 3 13 69WS248cnO427m4e98owyLvItMWCJIIIZ24GAoTFXhP1F0U1JfkqB70EnLLrS3litqYP1xlkOrlDdKN1Exxdvg== || 48 kr. 14329 256 3 13 hjA8s7sjm3EMX0wT0tZQ1l+Q4miZChb/xQi5ncwMMscYJw3aTzwg9ZkTFeH621XcjMbNIKKWjxCMdPXimmATUw== || 46 kr. 14329 DNSKEY 13 1 86400 1797711665 1796498465 64641 kr.
+kr. | 59 | 0 | 1 | AN:
+kr. | 60 | 0 | 1 | AN:
+cn. | 43 | 0 | 1 | AN: 43 cn. 8259 33094 8 2 CCCF13ED73A83244F7D2936F0B6C3507D85C3EBC5E1BE4FB644064BC5B5FE3B2
+cn. | 48 | 0 | 1 | AN: 48 cn. 6112 256 3 8 AwEAAbcYkLP1LgIs/00+7HpV7o3XvQMYJJQkAuKwrYxkzjudzJyHygDWpOsPzBFjRh9JXNZbd1Ihx88MRAJASIPvkqg0sOo8rkTsU/IANqjQm3sO2QW2iJs/HPu3QE8evBaNXwVijSEcojexb3o3ywVLHzRdvEwsQvs3etD/pW+sLOfN || 48 cn. 6112 257 3 8 AwEAAdH1P6DeDV2GOLoYrLVmu9xv6k1Z7HD01Xg0zhiXNKeWFnXTbGLwgGN/jyz32ZcIUckEA7PXFJ/N1jfAlQ6QbayiiwYZpGi3/pQC+nRVJlywamsQMrDp3cvYZGNvL25AAEBCm6nRsyWQ9KjdtVNqpwNZLYGG7clsYRrknJnUW5ZBHUj30Aavxo4H5tSXHTZ0YIjEFjHPJbyFzYLITXZWS3zEsMht/E605uEH1sUYiIKeepjyWVbq+foljXsWjVXBfYA/KZBxbyKRMvzo8ar6IhNvs5yskrNGOBGqm1bZn43P/e7RIgDhHEwFLJR78uzD8hcRqXcri0+gIZ/m7BbS2es= || 46 cn. 6112 DNSKEY 8 1 86400 1798873508 1796280801 27768 cn. || 46 cn. 6112 DNSKEY 8 1 86400 1798873508 1796280801 33094 cn.
+cn. | 59 | 0 | 1 | AN:
+cn. | 60 | 0 | 1 | AN:
+au. | 43 | 0 | 1 | AN: 43 au. 17909 26642 8 2 3240A5DA092C3E1BA935CEDFB5289575911B561768C45B3C0EF58A830379146E
+au. | 48 | 0 | 1 | AN: 48 au. 6980 256 3 8 AwEAAaYnOOSct06Nvx/ooE1jOAXz/FTJT3a38s4/S/8+5r2V1BObf9YWXfDHLX8RyFmz1nGbbCl+er8iIwnW+BR4205m0lcCn3CeWjq78qK0xRiNQF32GQB4EZns53hIRfmNh4aDC6mKVVQ03HdXJRB0JLHJZUN6BXwQ/LjV6yrvtNe2+IAncPGiQRvB7XUEgQZwcpU7hiljXlTlatSK6qEqg5F4EuCWK0ePzuC4yl5ltzitAX/l89+gBUIPlZRsoidbYPzIASdd0eF7I956IwQBK6KvMpKawu+gStzUigShJuAayn+VyU8uzk8ZlaTGgQf2jTX91w/Y2RmABZD1OZNWRx8= || 48 au. 6980 256 3 8 AwEAAbfOOyfz0/P/+G86CniB9kQBPUZ1Pg/FhzrfNZxzh+EFXDBg2Lzjn000aA2n0qeZZ5rgNmfa/NkyEeoW5PPq8hRkL995w/ZRHO27xkNmGxrRze5Whpsn41MiSNwHlwo7/40TJsKs9glDOLYtGzBbgNl7xjoHfRn2BKDen58GBYhraEijBhFUPNoZgCvm3GmKsLaDK38ZaLicnMN6Tbz8c342lhJ+iXB7p8p/ORqdN3pZJdKthPhmNFfrKilzxJBUCj+deKr5yagen7rLHg+dV44ndR0HAqD4tXUOZhTWrlCPDo528ln1guQ2b2YCVDRA16FmxMrmlReqXtpjS0pkxks= || 48 au. 6980 257 3 8 AwEAAdAQxB3BZX9qZeWHchaE4/nR4El5f4ZKigVucQvIdRLCewnCT9+GFvHM0Mmc64eij3mV6aWuHz/inI0y62a4TDGwPVgxmFnrbsWfeN/ZLw5ePCwvIkiryIhDFmYVwu2nAhSwGzB/En9Ohftmd2V9e5Q7trpPVdaMi8fvx1RtYfzb/PKZ9rgp1DG1uPQlktMpoGpjVXl+h6gi7V80qnNhwDoyNv08UOABf1oPLVflaUbfYRT4Ho55ZvBuvMlx8RxtaLDHIQhij6MVn3Dne6vEMKKQLeV77CbN4fBZCfQWWGEMEF8PA6SRPRwfzWBxxwnoVXceEXvYcQI/HNRVNnc794k= || 46 au. 6980 DNSKEY 8 1 43200 1798585962 1794951762 26642 au.
+au. | 59 | 0 | 1 | AN:
+au. | 60 | 0 | 1 | AN:
+_dsboot.ac-5.net._signal.carlane.ns.cloudflare.com. | 59 | 0 | 1 | AN:
+_dsboot.ac-5.net._signal.carlane.ns.cloudflare.com. | 60 | 0 | 1 | AN:
+_dsboot.ac-5.net._signal.jim.ns.cloudflare.com. | 59 | 0 | 1 | AN:
+_dsboot.ac-5.net._signal.jim.ns.cloudflare.com. | 60 | 0 | 1 | AN:
